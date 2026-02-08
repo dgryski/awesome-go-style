@@ -43,7 +43,7 @@ before trying to adopt one of these wholesale.
 * [The Ideas That Shaped Go](https://medium.com/@dgryski/the-ideas-that-shaped-go-21850a74295f)
 * [Software Engineering at Google](https://arxiv.org/abs/1702.01715)
 
-### Corporate/Project-specific Style Guildes
+### Corporate/Project-specific Style Guides
 
 * [bahlo/go-styleguide](https://github.com/bahlo/go-styleguide)
 * [CockroachDB](https://github.com/cockroachdb/cockroach/blob/master/docs/style.md)
@@ -80,9 +80,9 @@ practices, but otherwise mostly undocumented):
 //    * SECURITY and SECBUG are used for security related notes and issues
 ```
 
-If you have a bug tracker, TODO(bug#) is probalby more useful as they're likely
+If you have a bug tracker, TODO(bug#) is probably more useful as they're likely
 to stay static while maintainers move over time.  Similarly, including dates or
-release versions in the comment can ensure TODOs are revisisted at appropriate
+release versions in the comment can ensure TODOs are revisited at appropriate
 times.
 
 *Find this useful? [Buy me a coffee!](https://www.buymeacoffee.com/dgryski)*
