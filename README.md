@@ -14,6 +14,7 @@ before trying to adopt one of these wholesale.
 * [CodeReviewComments](https://github.com/golang/go/wiki/CodeReviewComments)
 * [Go Proverbs](https://go-proverbs.github.io)
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=dgryski_awesome-go-style) - Follow developers on GitHub and see what repos they star. Like a social feed for repo discovery.
 ### Googler Talks
 
 * [What’s in a name?](https://talks.golang.org/2014/names.slide#1)
